@@ -1,6 +1,6 @@
 ![Pedro Netto — Análise de dados, Analytics Engineering, SQL, Python e BI](assets/pedro-netto.svg)
 
-[**Portfólio**](https://pedro-netto-portfolio.peds.chatgpt.site/) · [Currículo em PDF](https://github.com/josepedrosoaresdesouzanetto-max/pedro-netto-portfolio/blob/main/public/curriculo-pedro-netto.pdf) · [LinkedIn](https://www.linkedin.com/in/pedro-netto-aaa739297/) · [E-mail](mailto:josepedrosoaresdesouzanetto@gmail.com)
+[**Baixar portfólio interativo (HTML)**](https://github.com/josepedrosoaresdesouzanetto-max/pedro-netto-portfolio/releases/download/v1.0.0/pedro-netto.html) · [Currículo em PDF](https://github.com/josepedrosoaresdesouzanetto-max/pedro-netto-portfolio/blob/main/public/curriculo-pedro-netto.pdf) · [LinkedIn](https://www.linkedin.com/in/pedro-netto-aaa739297/) · [E-mail](mailto:josepedrosoaresdesouzanetto@gmail.com)
 
 Investigo como uma escolha no SQL muda a decisão de negócio. Trabalho com Python, DuckDB e SQLite para construir indicadores que outras pessoas consigam conferir.
 
@@ -26,4 +26,4 @@ Investigo como uma escolha no SQL muda a decisão de negócio. Trabalho com Pyth
 
 ---
 
-Aberto a oportunidades em **Análise de Dados e BI**. [Ver estudos e demonstrações](https://github.com/josepedrosoaresdesouzanetto-max/pedro-netto-portfolio)
+Aberto a oportunidades em **Análise de Dados e BI**. [Ver código do portfólio](https://github.com/josepedrosoaresdesouzanetto-max/pedro-netto-portfolio)
